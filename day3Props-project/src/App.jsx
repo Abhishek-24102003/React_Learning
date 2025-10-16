@@ -70,6 +70,36 @@ let data = [
     tag2: "Mid-Level",
     price: 130,
     loc: "London, UK"
+  },
+  {
+    logo: "https://imgs.search.brave.com/FpnyRNRoovwDAwTfn4Un-es4uQ_6nByUIFalpA3R9EE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdDMu/ZGVwb3NpdHBob3Rv/cy5jb20vMTAwMTg2/MC8xNjM3NS9pLzQ1/MC9kZXBvc2l0cGhv/dG9zXzE2Mzc1NzYz/Mi1zdG9jay1waG90/by1hbWF6b24tbG9n/by1vbi1hLXdoaXRl/LmpwZw",
+    cname: "Amazon",
+    postday: 5,
+    title: "Senior UI/UX Designer",
+    tag1: "Part-Time",
+    tag2: "Senior Level",
+    price: 120,
+    loc: "Mumbai, India"
+  },
+  {
+    logo: "https://imgs.search.brave.com/mOprMKN9pXAJPa2Zht_8FPYuhPxE8HjnA8qmc7Ou15o/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuZGV6ZWVuLmNv/bS91cGxvYWRzLzIw/MjUvMDUvc3EtZ29v/Z2xlLWctbG9nby11/cGRhdGVfZGV6ZWVu/XzIzNjRfY29sXzAt/ODUyeDg1Mi5qcGc",
+    cname: "Google",
+    postday: 2,
+    title: "Full-Stack Developer",
+    tag1: "Full-Time",
+    tag2: "Mid-Level",
+    price: 150,
+    loc: "Bengaluru, India"
+  },
+  {
+    logo: "https://imgs.search.brave.com/m7NfdzL50Vg_jv9ZiPrsSTIEUZSW_pF374aGfqUtm7Y/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzE1L2Nm/LzdmLzE1Y2Y3ZjY1/ZDU2ZThmY2YxNmZh/MDhlNDVjZWFlODFk/LmpwZw",
+    cname: "Microsoft",
+    postday: 10,
+    title: "Product Manager",
+    tag1: "Full-Time",
+    tag2: "Senior Level",
+    price: 180,
+    loc: "Hyderabad, India"
   }
 ];
 const App = () => {

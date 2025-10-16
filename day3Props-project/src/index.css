@@ -18,8 +18,7 @@ body{
   flex-wrap: wrap;
   padding: 30px;
   gap: 10px;
-  width: 100vw;
-  background-color: #444;
+  width: 100vw
 }
 .card{
   background-color: #fff;
