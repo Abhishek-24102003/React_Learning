@@ -105,12 +105,7 @@ let data = [
 const App = () => {
   return (
     <div className='parent'>
-      {data.map(function (elem,idx) {
-        return <div key={idx}>
-          <Card logo={elem.logo} cname={elem.cname} postday={elem.postday} title={elem.title} tag1={elem.tag1}
-          tag2={elem.tag2} price={elem.price} loc={elem.loc}  />
-        </div>
-      })}
+      
     </div>
   )
 }
